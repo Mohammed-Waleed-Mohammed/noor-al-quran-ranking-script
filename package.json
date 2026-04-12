@@ -1,0 +1,11 @@
+{
+  "name": "quran-noor-rankings",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node calculate_rankings.js"
+  },
+  "dependencies": {
+    "firebase-admin": "^12.0.0"
+  }
+}
