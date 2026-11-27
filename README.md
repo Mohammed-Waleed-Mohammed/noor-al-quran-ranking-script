@@ -19,9 +19,9 @@ The app only reads these paths. The contract is documented at the top of `lib/fi
 
 ## Schedule
 
-[`.github/workflows/rankings.yml`](.github/workflows/rankings.yml) runs every day at **00:00 Saudi time (21:00 UTC)**.
+[`.github/workflows/rankings.yml`](.github/workflows/rankings.yml) runs every day at **00:07 Saudi time (21:07 UTC)**. It is deliberately not on the hour: GitHub is busiest at minute 0, and an on-the-hour schedule once started 6.5 hours late.
 
-- **Late starts:** GitHub sometimes starts scheduled runs 5–30 minutes late.
+- **Late starts:** GitHub can still start scheduled runs late at busy times. If that keeps happening, Google Cloud Scheduler (Firebase Blaze plan) runs on time.
 - **Failures:** a failed scheduled run opens (or comments on) an issue titled "Daily rankings run failed". GitHub also emails you about failed runs.
 - **Keep-alive:** GitHub turns off schedules in public repos after 60 days without activity. Every run re-enables the workflow to prevent that.
 - **Timing vs. the app:** the app uploads points at 23:00 device time. Gulf users (UTC+3) upload an hour before the run. Users further west upload after it, so their points show up in the next day's rankings. Points are cumulative, so nothing is lost.

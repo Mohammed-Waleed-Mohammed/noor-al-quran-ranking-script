@@ -2,9 +2,11 @@ name: Daily rankings
 
 on:
   schedule:
-    # 00:00 Saudi time (Asia/Riyadh, UTC+3, no daylight saving) = 21:00 UTC.
-    # GitHub may start scheduled runs late (often 5–30 min) at busy times.
-    - cron: "0 21 * * *"
+    # 00:07 Saudi time (Asia/Riyadh, UTC+3, no daylight saving) = 21:07 UTC.
+    # Not on the hour: GitHub queues the most scheduled jobs at minute 0, and
+    # a "0 21" schedule once started 6.5 hours late. 00:07 also lands before
+    # the app re-fetches rankings at 00:10.
+    - cron: "7 21 * * *"
   workflow_dispatch:
     inputs:
       dry_run:

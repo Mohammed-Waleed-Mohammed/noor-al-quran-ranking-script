@@ -7,8 +7,8 @@
  * Realtime Database, calculates worldwide and per-country rankings, and
  * writes the results back in ONE atomic multi-path update.
  *
- * It does not schedule itself. It runs every day at 00:00 Saudi time
- * (21:00 UTC) via .github/workflows/rankings.yml.
+ * It does not schedule itself. It runs every day at 00:07 Saudi time
+ * (21:07 UTC) via .github/workflows/rankings.yml.
  *
  * -------------------------------------------------------------------
  * Database paths READ:
